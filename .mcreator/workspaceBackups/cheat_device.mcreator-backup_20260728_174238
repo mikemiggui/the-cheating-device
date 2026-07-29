@@ -1,0 +1,221 @@
+{
+  "mod_elements": [
+    {
+      "name": "CheatingDeviceUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheating_device_ui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/cheatdevice/client/gui/CheatingDeviceUIScreen.java",
+          "src/main/java/net/mcreator/cheatdevice/world/inventory/CheatingDeviceUIMenu.java",
+          "src/main/java/net/mcreator/cheatdevice/network/CheatingDeviceUIButtonMessage.java"
+        ]
+      }
+    },
+    {
+      "name": "CheatDeviceGamemode",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheat_device_gamemode",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/cheatdevice/procedures/CheatDeviceGamemodeProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CheatingDevice",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheating_device",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/cheat_device/models/item/cheating_device.json",
+          "src/main/java/net/mcreator/cheatdevice/item/inventory/CheatingDeviceInventoryCapability.java",
+          "src/main/java/net/mcreator/cheatdevice/item/CheatingDeviceItem.java"
+        ]
+      }
+    },
+    {
+      "name": "CheatDeviceGamerule",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheat_device_gamerule",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/cheatdevice/procedures/CheatDeviceGameruleProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CheatDeviceDay",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheat_device_day",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/cheatdevice/procedures/CheatDeviceDayProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CheatDeviceNoon",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheat_device_noon",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/cheatdevice/procedures/CheatDeviceNoonProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CheatDeviceNight",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheat_device_night",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/cheatdevice/procedures/CheatDeviceNightProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CheatDeviceTP",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cheat_device_tp",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/cheatdevice/procedures/CheatDeviceTPProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "gui.cheat_device.cheating_device_ui.label_apply_to_everyone": "Entity",
+      "gui.cheat_device.cheating_device_ui.EveryPlayer": "",
+      "gui.cheat_device.cheating_device_ui.Gamemode_suffix": "",
+      "gui.cheat_device.cheating_device_ui.label_ganenide": "Gamemode",
+      "gui.cheat_device.cheating_device_ui.button_yes": "Execute",
+      "gui.cheat_device.cheating_device_ui.Gamemode_prefix": "",
+      "gui.cheat_device.cheating_device_ui.label_cheating_device": "Cheating Device",
+      "gui.cheat_device.cheating_device_ui.GamemodeEntity": "Insert a player\u0027s name",
+      "item.cheat_device.cheating_device": "Cheating Device",
+      "gui.cheat_device.cheating_device_ui.tooltip_0_survival_1_creative_2": "0 \u003d Survival, 1 \u003d Creative, 2 \u003d Adventure and 3 \u003d Spectator",
+      "gui.cheat_device.cheating_device_ui.label_empty": "?",
+      "gui.cheat_device.cheating_device_ui.label_empty1": "?",
+      "gui.cheat_device.cheating_device_ui.label_gamerule": "Gamerule (write in camelCase)",
+      "gui.cheat_device.cheating_device_ui.GameruleInput": "",
+      "gui.cheat_device.cheating_device_ui.button_set_gamerule": "Set Gamerule",
+      "gui.cheat_device.cheating_device_ui.tooltip_insert_a_gamerule_then_set_it_t": "Insert a true or false gamerule, then set it to true or false (or insert a number below for gamerules that use numbers.)",
+      "gui.cheat_device.cheating_device_ui.CheckGamerule": "",
+      "gui.cheat_device.cheating_device_ui.IntegerGamerule": "Insert a number.",
+      "gui.cheat_device.cheating_device_ui.GamemodePlayer": "@a, player\u0027s name, etc...",
+      "gui.cheat_device.cheating_device_ui.label_to_player": "to player",
+      "gui.cheat_device.cheating_device_ui.button_night": "Night",
+      "gui.cheat_device.cheating_device_ui.button_noon": "Noon",
+      "gui.cheat_device.cheating_device_ui.label_set_time_to": "Set time to",
+      "gui.cheat_device.cheating_device_ui.button_day": "Day",
+      "gui.cheat_device.cheating_device_ui.ZInput": "Z",
+      "gui.cheat_device.cheating_device_ui.label_tp_to": "TP to",
+      "gui.cheat_device.cheating_device_ui.XInput": "X",
+      "gui.cheat_device.cheating_device_ui.YInput": "Y",
+      "gui.cheat_device.cheating_device_ui.button_tp": "TP"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/cheatdevice/init/CheatDeviceModScreens.java",
+      "src/main/java/net/mcreator/cheatdevice/init/CheatDeviceModMenus.java",
+      "src/main/java/net/mcreator/cheatdevice/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/cheatdevice/init/CheatDeviceModItems.java",
+      "src/main/java/net/mcreator/cheatdevice/CheatDeviceMod.java",
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "cheat_device",
+    "modName": "Cheat Device",
+    "version": "1.0.0",
+    "description": "Too lazy to use commands? Then this device will save your time! Most of the time, atleast.",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.cheatdevice"
+  },
+  "mcreatorVersion": 202600230420
+}

@@ -1,0 +1,521 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 332,
+    "height": 195,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "label",
+        "data": {
+          "name": "label_cheating_device",
+          "text": {
+            "fixedValue": "Cheating Device"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 54,
+          "y": 30,
+          "locked": false
+        }
+      },
+      {
+        "type": "slider",
+        "data": {
+          "name": "Gamemode",
+          "min": 0.0,
+          "max": 3.0,
+          "value": 1.0,
+          "step": 1.0,
+          "prefix": "",
+          "suffix": "",
+          "width": 40,
+          "height": 20,
+          "x": 60,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_ganenide",
+          "text": {
+            "fixedValue": "Gamemode"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 60,
+          "y": 51,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_yes",
+          "text": "Execute",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceGamemode",
+          "width": 40,
+          "height": 20,
+          "x": 59,
+          "y": 93,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_0_survival_1_creative_2",
+          "text": {
+            "fixedValue": "0 = Survival, 1 = Creative, 2 = Adventure and 3 = Spectator"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 102,
+          "y": 67,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty",
+          "text": {
+            "fixedValue": "?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 110,
+          "y": 74,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_gamerule",
+          "text": {
+            "fixedValue": "Gamerule (write in camelCase)"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 53,
+          "y": 128,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "",
+          "name": "GameruleInput",
+          "width": 120,
+          "height": 20,
+          "x": 53,
+          "y": 144,
+          "locked": false
+        }
+      },
+      {
+        "type": "checkbox",
+        "data": {
+          "name": "CheckGamerule",
+          "text": "",
+          "x": 176,
+          "y": 144,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_set_gamerule",
+          "text": "Set Gamerule",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceGamerule",
+          "width": 85,
+          "height": 20,
+          "x": 82,
+          "y": 168,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_insert_a_gamerule_then_set_it_t",
+          "text": {
+            "fixedValue": "Insert a true or false gamerule, then set it to true or false (or insert a number below for gamerules that use numbers.)"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 170,
+          "y": 168,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty1",
+          "text": {
+            "fixedValue": "?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 179,
+          "y": 174,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "Insert a number.",
+          "name": "IntegerGamerule",
+          "width": 120,
+          "height": 20,
+          "x": 73,
+          "y": 194,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_set_time_to",
+          "text": {
+            "fixedValue": "Set time to"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 167,
+          "y": 53,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_day",
+          "text": "Day",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceDay",
+          "width": 40,
+          "height": 20,
+          "x": 138,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_noon",
+          "text": "Noon",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceNoon",
+          "width": 45,
+          "height": 20,
+          "x": 180,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_night",
+          "text": "Night",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceNight",
+          "width": 50,
+          "height": 20,
+          "x": 227,
+          "y": 69,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_tp_to",
+          "text": {
+            "fixedValue": "TP to"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 274,
+          "y": 100,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "X",
+          "name": "XInput",
+          "width": 120,
+          "height": 20,
+          "x": 229,
+          "y": 113,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "Y",
+          "name": "YInput",
+          "width": 120,
+          "height": 20,
+          "x": 229,
+          "y": 135,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "Z",
+          "name": "ZInput",
+          "width": 120,
+          "height": 20,
+          "x": 229,
+          "y": 157,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_tp",
+          "text": "TP",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceTP",
+          "width": 35,
+          "height": 20,
+          "x": 270,
+          "y": 180,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_set_the_world_to_a_specific_time",
+          "text": {
+            "fixedValue": "Set the world to a specific time of the day"
+          },
+          "width": 24,
+          "height": 24,
+          "x": 229,
+          "y": 42,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty2",
+          "text": {
+            "fixedValue": "?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 238,
+          "y": 48,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_teleport_to_certain_coordinates",
+          "text": {
+            "fixedValue": "Teleport to certain coordinates by inserting them in the text boxes and pressing \"TP\""
+          },
+          "width": 24,
+          "height": 24,
+          "x": 351,
+          "y": 131,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty3",
+          "text": {
+            "fixedValue": "?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 360,
+          "y": 138,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_1_hp_damage",
+          "text": "1 HP damage",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceDamage",
+          "width": 80,
+          "height": 20,
+          "x": 116,
+          "y": 101,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_damages_yourself_by_1",
+          "text": {
+            "fixedValue": "Damages yourself by 1."
+          },
+          "width": 24,
+          "height": 24,
+          "x": 199,
+          "y": 99,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty4",
+          "text": {
+            "fixedValue": "?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 209,
+          "y": 107,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_give_xp",
+          "text": {
+            "fixedValue": "Give XP"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 299,
+          "y": 30,
+          "locked": false
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "Insert XP Value",
+          "name": "XPInput",
+          "width": 120,
+          "height": 20,
+          "x": 255,
+          "y": 45,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_give_xp",
+          "text": "Give XP",
+          "isUndecorated": false,
+          "onClick": "CheatDeviceXP",
+          "width": 60,
+          "height": 20,
+          "x": 290,
+          "y": 67,
+          "locked": false
+        }
+      },
+      {
+        "type": "tooltip",
+        "data": {
+          "name": "tooltip_gives_yourself_xp",
+          "text": {
+            "fixedValue": "Gives yourself XP"
+          },
+          "width": 22,
+          "height": 17,
+          "x": 343,
+          "y": 26,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_empty5",
+          "text": {
+            "fixedValue": "?"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 350,
+          "y": 29,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 16,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

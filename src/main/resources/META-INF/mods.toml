@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+
+[[mods]]
+modId="cheat_device"
+version="1.0.0"
+displayName="Cheat Device"
+displayURL="https://mcreator.net"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="Mikemiggui"
+description="Too lazy to use commands? Then this device will save your time! Most of the time, atleast."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.cheat_device]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration
